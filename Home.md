@@ -10,10 +10,9 @@ entrar em contato com os proprietários e realizar pedidos.
 # Casos de Uso
 
 * UC001- Acessar a página
-* UC002- Navegar pela página
-* UC003- Navegar utilizando o menu
-* UC004- Acessar os itens do menu
-* UC005- Acessar o formulário de contato
+* UC002- Navegar utilizando o menu
+* UC003- Acessar os itens do menu
+* UC004- Acessar o formulário de contato
 
 
 
