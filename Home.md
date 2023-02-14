@@ -5,8 +5,6 @@ entrar em contato com os proprietários e realizar pedidos.
 
 [Hamburgueria](https://github.com/Sidnei2018/Hamburgueria.git) 🍔
 
-#
-
 # Casos de Uso
 
 * UC001- Acessar a página
